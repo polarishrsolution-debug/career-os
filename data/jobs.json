@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:40:08Z",
+ "updated": "2026-11-29T09:39:52Z",
  "rows": [
   {
    "id": "T001",
@@ -1445,7 +1445,7 @@
   {
    "id": "T042",
    "stage": "To apply",
-   "alert": "🟡 Closes in 8 days",
+   "alert": "🟠 Closes in 7 days",
    "organisation": "Investigo",
    "role": "Product Owner – Insurance",
    "sector": "Non-university",
@@ -3417,7 +3417,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 41 days",
+   "alert": "🟡 Closes in 40 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -3603,7 +3603,7 @@
   {
    "id": "N040",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "Newcastle University",
    "role": "Transformation Programme/Project Manager",
    "sector": "University",
@@ -4443,7 +4443,7 @@
   {
    "id": "N064",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "Swansea University",
    "role": "Project Manager (Online Learning)",
    "sector": "University",
@@ -4837,7 +4837,7 @@
   {
    "id": "N075",
    "stage": "To apply",
-   "alert": "🟠 Closes in 5 days",
+   "alert": "🟠 Closes in 4 days",
    "organisation": "UCL",
    "role": "Business Systems and Data Manager – Workplace Health (ref B30-00300)",
    "sector": "University",
@@ -5121,7 +5121,7 @@
   {
    "id": "N083",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "University of York",
    "role": "Senior Systems Analyst (Student Systems / SITS) — ref 15430",
    "sector": "University",
@@ -5401,7 +5401,7 @@
   {
    "id": "N091",
    "stage": "To apply",
-   "alert": "🔴 Closes in 2 days",
+   "alert": "🔴 Closes in 1 day",
    "organisation": "Department for Work and Pensions (DWP Digital)",
    "role": "Product Manager (Grade 7, Data & Analytics)",
    "sector": "Non-university",
@@ -5470,7 +5470,7 @@
   {
    "id": "N093",
    "stage": "To apply",
-   "alert": "🔴 Closes in 2 days",
+   "alert": "🔴 Closes in 1 day",
    "organisation": "University of Westminster (Digital & Technology Services)",
    "role": "Head of Applications (ref 50075973)",
    "sector": "University",
@@ -5873,7 +5873,7 @@
   {
    "id": "N106",
    "stage": "To apply",
-   "alert": "🟠 Closes in 5 days",
+   "alert": "🟠 Closes in 4 days",
    "organisation": "University of Surrey",
    "role": "Technical Integration Analyst (ref 057126)",
    "sector": "University",
@@ -6256,7 +6256,7 @@
    "last_verified": "28 Nov 2026",
    "sector": "Non-university",
    "stage": "To apply",
-   "alert": "🔴 Closes in 2 days",
+   "alert": "🔴 Closes in 1 day",
    "organisation": "Coursera",
    "role": "Enterprise Implementation Manager",
    "location": "London (hybrid)",
@@ -6336,6 +6336,99 @@
     {
      "at": "2026-11-28T08:55:29Z",
      "what": "Daily search: added (listing verified live on Hunt UK Visa Sponsors; official employer advert not opened this run)"
+    }
+   ]
+  },
+  {
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Baringa",
+   "role": "Manager, Digital & Technology – Front Office Transformation (Customer Platforms)",
+   "sector": "Non-university",
+   "location": "London (hybrid)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Baringa Partners LLP listed as Skilled Worker sponsor (A-rated, per register-synced tarve.co.uk; GOV.UK CSV not directly reachable this run), advert silent",
+   "fit": 6,
+   "fit_reason": "CRM/front-office platform selection, requirements, journeys and roadmaps map well to his SAMS360 student-recruitment CRM product leadership and BA background.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Advise clients on CRM/front-office platform choice (Salesforce, ServiceNow, Braze), requirements, customer journeys, operating models and roadmaps; mobilise and lead transformation programmes incl. Salesforce Data Cloud/Agentforce, AI and automation.",
+   "notes": "Gaps: expects hands-on Salesforce/ServiceNow functional depth and consulting experience (business development, practice building); no Salesforce certifications. Posting date not shown (approx. early–mid Nov 2026).",
+   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/5031183101",
+   "source": "Greenhouse (Baringa careers board)",
+   "added": "2026-11-29",
+   "legal_entity": "Baringa Partners LLP",
+   "last_verified": "2026-11-29",
+   "id": "N121",
+   "history": [
+    {
+     "at": "2026-11-29T09:21:30Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Kroo Bank",
+   "role": "Senior Product Manager (Retail Banking)",
+   "sector": "Non-university",
+   "location": "London Bridge (hybrid, office once a week)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Kroo Bank Ltd shown as licensed sponsor (Hunt UK Visa Sponsors sponsor panel; GOV.UK CSV not directly reachable this run), advert silent",
+   "fit": 6,
+   "fit_reason": "End-to-end product ownership, squad leadership and payments/product metrics experience transfer to a digital bank's core retail products.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own vision, roadmap and lifecycle of core retail banking products; lead a squad of engineers and designers; work with Risk, Compliance, Ops and Finance; track adoption, retention and commercial metrics; apply AI and automation.",
+   "notes": "Gaps: wants retail/challenger/digital banking experience and UK banking regulation knowledge. Posted 2026-11-12.",
+   "url": "https://apply.workable.com/kroo/jobs/view/A237B42C67",
+   "source": "Workable (Kroo careers)",
+   "added": "2026-11-29",
+   "legal_entity": "Kroo Bank Ltd",
+   "last_verified": "2026-11-29",
+   "id": "N122",
+   "history": [
+    {
+     "at": "2026-11-29T09:21:30Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Aiviq",
+   "role": "Technical Business Analyst",
+   "sector": "Non-university",
+   "location": "London (hybrid)",
+   "salary": "Competitive (not stated)",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "❔ Unknown — employing entity and sponsor licence not found on the register this run; advert silent (form asks whether sponsorship will be required)",
+   "fit": 6,
+   "fit_reason": "Client implementation, data connectors, acceptance criteria and SQL-driven analysis fit his BA, integration and data science skills.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Deliver client implementations for an asset-management fintech: build data connectors, scope work, write acceptance/test criteria and technical docs, analyse data to find implementation issues, test with Engineering and QA.",
+   "notes": "Gaps: 3+ years technical BA preferably in financial services, advanced SQL and database design, asset-management domain. Likely an older always-open advert. Verify licence before applying.",
+   "url": "https://job-boards.greenhouse.io/aiviq/jobs/7981780002",
+   "source": "Greenhouse (Aiviq careers board)",
+   "added": "2026-11-29",
+   "legal_entity": "Unconfirmed (Aiviq)",
+   "last_verified": "2026-11-29",
+   "id": "N123",
+   "history": [
+    {
+     "at": "2026-11-29T09:21:30Z",
+     "what": "Daily search: added (official advert verified open)"
     }
    ]
   }
