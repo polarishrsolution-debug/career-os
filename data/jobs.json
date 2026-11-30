@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:39:52Z",
+ "updated": "2026-11-30T09:40:25Z",
  "rows": [
   {
    "id": "T001",
@@ -1445,7 +1445,7 @@
   {
    "id": "T042",
    "stage": "To apply",
-   "alert": "🟠 Closes in 7 days",
+   "alert": "🟠 Closes in 6 days",
    "organisation": "Investigo",
    "role": "Product Owner – Insurance",
    "sector": "Non-university",
@@ -3417,7 +3417,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 40 days",
+   "alert": "🟡 Closes in 39 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -3602,8 +3602,8 @@
   },
   {
    "id": "N040",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "Newcastle University",
    "role": "Transformation Programme/Project Manager",
    "sector": "University",
@@ -3629,6 +3629,10 @@
     {
      "at": "2026-11-12T13:46:23Z",
      "what": "Deep search (on Adnan's request): added"
+    },
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ],
    "prep": [],
@@ -4442,8 +4446,8 @@
   },
   {
    "id": "N064",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "Swansea University",
    "role": "Project Manager (Online Learning)",
    "sector": "University",
@@ -4469,6 +4473,10 @@
     {
      "at": "2026-11-13T08:59:43Z",
      "what": "Daily search: added"
+    },
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ],
    "prep": [],
@@ -4764,8 +4772,8 @@
   },
   {
    "id": "N073",
-   "stage": "Watchlist — verify licence",
-   "alert": "🟡 Closes in 9 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "Coventry University Group (CU Corporate Services Ltd)",
    "role": "Senior Planning and Insights Analyst (12-month maternity cover)",
    "sector": "University",
@@ -4791,6 +4799,10 @@
     {
      "at": "2026-11-13T08:59:43Z",
      "what": "Daily search: added"
+    },
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ],
    "prep": [],
@@ -4837,7 +4849,7 @@
   {
    "id": "N075",
    "stage": "To apply",
-   "alert": "🟠 Closes in 4 days",
+   "alert": "🟠 Closes in 3 days",
    "organisation": "UCL",
    "role": "Business Systems and Data Manager – Workplace Health (ref B30-00300)",
    "sector": "University",
@@ -5120,8 +5132,8 @@
   },
   {
    "id": "N083",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "University of York",
    "role": "Senior Systems Analyst (Student Systems / SITS) — ref 15430",
    "sector": "University",
@@ -5147,6 +5159,10 @@
     {
      "at": "2026-11-18T09:20:00Z",
      "what": "Daily search: added"
+    },
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ],
    "prep": [],
@@ -5401,7 +5417,7 @@
   {
    "id": "N091",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "Department for Work and Pensions (DWP Digital)",
    "role": "Product Manager (Grade 7, Data & Analytics)",
    "sector": "Non-university",
@@ -5470,7 +5486,7 @@
   {
    "id": "N093",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "University of Westminster (Digital & Technology Services)",
    "role": "Head of Applications (ref 50075973)",
    "sector": "University",
@@ -5873,7 +5889,7 @@
   {
    "id": "N106",
    "stage": "To apply",
-   "alert": "🟠 Closes in 4 days",
+   "alert": "🟠 Closes in 3 days",
    "organisation": "University of Surrey",
    "role": "Technical Integration Analyst (ref 057126)",
    "sector": "University",
@@ -6155,8 +6171,8 @@
   },
   {
    "id": "N115",
-   "stage": "Watchlist — verify licence",
-   "alert": "🔴 Closes in 2 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "Alzheimer's Society",
    "role": "Senior Product Manager (ref 4287)",
    "sector": "Non-university",
@@ -6181,6 +6197,10 @@
     {
      "at": "2026-11-27T09:02:21Z",
      "what": "Daily search: added (official advert verified open)"
+    },
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ]
   },
@@ -6256,7 +6276,7 @@
    "last_verified": "28 Nov 2026",
    "sector": "Non-university",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "Coursera",
    "role": "Enterprise Implementation Manager",
    "location": "London (hybrid)",
@@ -6428,6 +6448,161 @@
    "history": [
     {
      "at": "2026-11-29T09:21:30Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "System C Healthcare",
+   "role": "Product Manager – Social Care & Education solutions",
+   "sector": "Non-university",
+   "location": "Hybrid/remote – Leeds, Liverpool or Oxford",
+   "salary": "£60,000 – £70,000",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "⚠️ Licensed — unconfirmed: System C Healthcare Ltd on the register (Skilled Worker, per sponsor-register aggregator), advert silent",
+   "fit": 7,
+   "fit_reason": "B2B software PM owning a portfolio sold to councils and education customers and leading POs/BAs, close to his SAMS360 product-lead and BA background.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own the product lifecycle for Social Care & Education products: roadmaps and release plans, market/customer research, business cases, delivery with Engineering, lead POs and BAs, go-to-market material, customer forums.",
+   "notes": "Gaps: no UK local-government or social-care domain experience; wants commercial software PM accountability. Employer has issued few sponsored visas, so ask about sponsorship up front. Register checked via aggregator (GOV.UK register page not reachable this run).",
+   "url": "https://jobs.jobvite.com/system-c/job/oLS6zfw2",
+   "source": "Hunt UK Visa Sponsors → official Jobvite advert",
+   "added": "2026-11-30",
+   "legal_entity": "System C Healthcare Ltd",
+   "last_verified": "2026-11-30",
+   "id": "N124",
+   "history": [
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "UBDS Group",
+   "role": "Senior Consultant – Product Management (Product Manager / Product Owner)",
+   "sector": "Non-university",
+   "location": "London (hybrid)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "❔ Unknown — aggregator lists UBDS IT Consulting Ltd as a licensed sponsor but the route and exact entity were not confirmed on the GOV.UK register; advert silent",
+   "fit": 6,
+   "fit_reason": "Digital consultancy PM/PO role running discovery-to-live agile delivery, matching his backlog, user-story and stakeholder experience.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Set product vision and priorities, own and prioritise backlogs, write user stories and acceptance criteria, work with research/design/engineering, manage stakeholders from discovery to live for government and defence clients.",
+   "notes": "Gaps: public-sector / GOV.UK Service Standard experience highly desirable; some placements need existing SC clearance (usually needs years of UK residence), so only non-SC work may be open. Verify licence before applying.",
+   "url": "https://apply.workable.com/ubds/jobs/view/0A04C7A3C8",
+   "source": "Workable (UBDS careers board)",
+   "added": "2026-11-30",
+   "legal_entity": "Unconfirmed (UBDS IT Consulting Ltd per aggregator)",
+   "last_verified": "2026-11-30",
+   "id": "N125",
+   "history": [
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "PACT Solutions",
+   "role": "Senior Consultant – Business Analyst (HE transformation)",
+   "sector": "Non-university",
+   "location": "Manchester (hybrid; UK/Ireland client travel)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "❔ Unknown — PACT SOLUTIONS LTD (Companies House 15068514) could not be confirmed on the register this run; advert silent",
+   "fit": 8,
+   "fit_reason": "Lead-BA consultancy on university transformation (student lifecycle, records, CRM, ERP) mirrors his SAMS360 HE product and BA background.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Lead business analysis on university transformation programmes: discovery, requirements, process redesign, senior-stakeholder workshops, solution/TOM input, coaching and QA of other analysts, support for proposals.",
+   "notes": "Gaps: consultancy background preferred; BA workstream leadership evidence; BCS/CBAP desirable. Posted date unknown and open status inferred from the live Apply link — confirm it is live. Verify licence before applying. Same firm as N111.",
+   "url": "https://jobs.workable.com/view/11f36746-ecef-4196-8e3c-e25422b2caa5",
+   "source": "Workable (PACT Solutions listing)",
+   "added": "2026-11-30",
+   "legal_entity": "Unconfirmed (PACT SOLUTIONS LTD)",
+   "last_verified": "2026-11-30",
+   "id": "N126",
+   "history": [
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "oomi (Centrepoint Computer Services Limited)",
+   "role": "Business Analyst – SaaS & CRM Implementation",
+   "sector": "Non-university",
+   "location": "Remote, UK (client travel)",
+   "salary": "Competitive (not stated)",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "❔ Unknown — Centrepoint Computer Services Limited not verified on the register this run; advert silent",
+   "fit": 7,
+   "fit_reason": "Client-facing BA for CRM/SaaS implementations (discovery, fit-gap, configuration, user stories) close to his CRM product and implementation work.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Run client discovery workshops, fit-gap against the oomi CRM/membership platform, configuration recommendations, user stories and acceptance criteria, scope/change control, solution playbacks, feed gaps to Product.",
+   "notes": "Gaps: membership-sector knowledge and Dynamics/oomi platform exposure desirable. Advert page last modified Aug 2026 — may be an older always-open post. Small firm; verify licence before applying.",
+   "url": "https://www.oomi.co.uk/?p=3612",
+   "source": "IT Jobs Watch → employer careers page",
+   "added": "2026-11-30",
+   "legal_entity": "Unconfirmed (Centrepoint Computer Services Limited t/a oomi)",
+   "last_verified": "2026-11-30",
+   "id": "N127",
+   "history": [
+    {
+     "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Argus Media",
+   "role": "Senior Business Systems Analyst – CRM (Salesforce)",
+   "sector": "Non-university",
+   "location": "Central London (hybrid)",
+   "salary": "Competitive + bonus (not stated)",
+   "deadline": "",
+   "deadline_text": "No closing date stated",
+   "sponsorship": "❔ Unknown — licence appears held by parent Fleet Bidco Limited (Skilled Worker, per aggregator); employing entity Argus Media Limited not confirmed on the register; advert silent",
+   "fit": 6,
+   "fit_reason": "Senior CRM BA/BSA work (requirements, process and data modelling, backlog, UAT, CRM–ERP integration) matches his CRM, integration and Agile strengths.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Define requirements, model current/future processes and data flows, manage backlog and defects, hands-on Salesforce configuration, user management and data quality, training, UAT and go-live across CRM, ERP and integrations.",
+   "notes": "Gaps: Salesforce Platform Administrator certification is essential (CPQ/Sales Cloud ideal) — likely a hard gap; BCS desirable. Posted date unknown. Confirm which entity would sponsor.",
+   "url": "https://careers.argusmedia.com/jobs/7913866-senior-business-systems-analyst-crm",
+   "source": "Argus Media careers site",
+   "added": "2026-11-30",
+   "legal_entity": "Argus Media Limited (licence possibly held by Fleet Bidco Limited)",
+   "last_verified": "2026-11-30",
+   "id": "N128",
+   "history": [
+    {
+     "at": "2026-11-30T09:15:05Z",
      "what": "Daily search: added (official advert verified open)"
     }
    ]
