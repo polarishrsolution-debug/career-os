@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:40:25Z",
+ "updated": "2026-12-01T09:39:47Z",
  "rows": [
   {
    "id": "T001",
@@ -1445,7 +1445,7 @@
   {
    "id": "T042",
    "stage": "To apply",
-   "alert": "🟠 Closes in 6 days",
+   "alert": "🟠 Closes in 5 days",
    "organisation": "Investigo",
    "role": "Product Owner – Insurance",
    "sector": "Non-university",
@@ -3417,7 +3417,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 39 days",
+   "alert": "🟡 Closes in 38 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -4849,7 +4849,7 @@
   {
    "id": "N075",
    "stage": "To apply",
-   "alert": "🟠 Closes in 3 days",
+   "alert": "🔴 Closes in 2 day(s)",
    "organisation": "UCL",
    "role": "Business Systems and Data Manager – Workplace Health (ref B30-00300)",
    "sector": "University",
@@ -5416,8 +5416,8 @@
   },
   {
    "id": "N091",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "Department for Work and Pensions (DWP Digital)",
    "role": "Product Manager (Grade 7, Data & Analytics)",
    "sector": "Non-university",
@@ -5443,6 +5443,10 @@
     {
      "at": "2026-11-20T09:30:00Z",
      "what": "Daily search: added (DWP careers list + advert details verified)"
+    },
+    {
+     "at": "2026-12-01T09:01:37Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ],
    "prep": [],
@@ -5485,8 +5489,8 @@
   },
   {
    "id": "N093",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "University of Westminster (Digital & Technology Services)",
    "role": "Head of Applications (ref 50075973)",
    "sector": "University",
@@ -5511,6 +5515,10 @@
     {
      "at": "2026-11-22T09:27:01Z",
      "what": "Daily search: added (official advert verified open)"
+    },
+    {
+     "at": "2026-12-01T09:01:37Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ]
   },
@@ -5889,7 +5897,7 @@
   {
    "id": "N106",
    "stage": "To apply",
-   "alert": "🟠 Closes in 3 days",
+   "alert": "🔴 Closes in 2 day(s)",
    "organisation": "University of Surrey",
    "role": "Technical Integration Analyst (ref 057126)",
    "sector": "University",
@@ -6275,8 +6283,8 @@
    "added": "2026-11-28",
    "last_verified": "28 Nov 2026",
    "sector": "Non-university",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "Coursera",
    "role": "Enterprise Implementation Manager",
    "location": "London (hybrid)",
@@ -6294,6 +6302,10 @@
     {
      "at": "2026-11-28T08:55:29Z",
      "what": "Daily search: added (listing verified live on Hunt UK Visa Sponsors; official employer advert not opened this run)"
+    },
+    {
+     "at": "2026-12-01T09:01:37Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ]
   },
@@ -6603,6 +6615,37 @@
    "history": [
     {
      "at": "2026-11-30T09:15:05Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N129",
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Veracross",
+   "role": "Implementation Manager, Student Billing",
+   "sector": "Non-university",
+   "location": "United Kingdom (remote; up to 15% travel, mainly UK/Europe)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date stated (posted 13 Oct 2026)",
+   "sponsorship": "❔ Unknown — UK employing entity not confirmed on the Home Office register (register could not be checked this run); advert silent on sponsorship and lists \"Authorized to work in the UK\" as a requirement",
+   "fit": 6,
+   "fit_reason": "School-management SaaS implementation of student billing/payments modules maps to his SAMS Pay product ownership, edtech background and implementation/stakeholder work.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Lead end-to-end implementations of Veracross Student Billing and connected modules for independent schools' Business Offices: discovery, configuration, data conversion, change management, project plans, training and go-live handoff; act as internal Student Billing SME.",
+   "notes": "Gaps: accounting background / school Business Office experience and solid accounting fundamentals are essential. \"Authorized to work in the UK\" requirement may mean no sponsorship — confirm with the recruiter before applying, and verify Veracross's UK entity on the sponsor register.",
+   "url": "https://apply.workable.com/veracross/j/55DF52C0BD/",
+   "source": "Veracross careers (Workable)",
+   "added": "2026-12-01",
+   "legal_entity": "Veracross (UK entity not confirmed)",
+   "last_verified": "2026-12-01",
+   "history": [
+    {
+     "at": "2026-12-01T09:01:37Z",
      "what": "Daily search: added (official advert verified open)"
     }
    ]
