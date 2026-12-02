@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:39:47Z",
+ "updated": "2026-12-02T09:40:14Z",
  "rows": [
   {
    "id": "T001",
@@ -1445,7 +1445,7 @@
   {
    "id": "T042",
    "stage": "To apply",
-   "alert": "🟠 Closes in 5 days",
+   "alert": "🟠 Closes in 4 days",
    "organisation": "Investigo",
    "role": "Product Owner – Insurance",
    "sector": "Non-university",
@@ -3417,7 +3417,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 38 days",
+   "alert": "🟡 Closes in 37 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -4849,7 +4849,7 @@
   {
    "id": "N075",
    "stage": "To apply",
-   "alert": "🔴 Closes in 2 day(s)",
+   "alert": "🔴 Closes in 1 day(s)",
    "organisation": "UCL",
    "role": "Business Systems and Data Manager – Workplace Health (ref B30-00300)",
    "sector": "University",
@@ -5897,7 +5897,7 @@
   {
    "id": "N106",
    "stage": "To apply",
-   "alert": "🔴 Closes in 2 day(s)",
+   "alert": "🔴 Closes in 1 day(s)",
    "organisation": "University of Surrey",
    "role": "Technical Integration Analyst (ref 057126)",
    "sector": "University",
@@ -5962,8 +5962,8 @@
   },
   {
    "id": "N108",
-   "stage": "Watchlist — verify licence",
-   "alert": "🟡 Closes in 8 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "University of Cambridge (University Change Support Office)",
    "role": "Lead: Portfolio Performance (Business Planning) (ref YV51605)",
    "sector": "University",
@@ -5988,6 +5988,10 @@
     {
      "at": "2026-11-23T09:26:01Z",
      "what": "Daily search: added (official advert verified open)"
+    },
+    {
+     "at": "2026-12-02T09:01:33Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ]
   },
@@ -6086,8 +6090,8 @@
   },
   {
    "id": "N112",
-   "stage": "Watchlist — verify licence",
-   "alert": "🟠 Closes in 7 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "ASCL (Association of School and College Leaders)",
    "role": "Business Analyst / Product Manager (CRM refresh, 6-month FTC)",
    "sector": "Non-university",
@@ -6112,6 +6116,10 @@
     {
      "at": "2026-11-24T09:28:22Z",
      "what": "Daily search: added (official advert verified open)"
+    },
+    {
+     "at": "2026-12-02T09:01:33Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ]
   },
@@ -6649,6 +6657,99 @@
      "what": "Daily search: added (official advert verified open)"
     }
    ]
+  },
+  {
+   "id": "N130",
+   "stage": "To apply",
+   "alert": "🟠 Closes in 6 days",
+   "organisation": "HM Revenue & Customs (HMRC)",
+   "role": "Business Analyst – Enterprise CRM (eCRM)",
+   "sector": "Non-university",
+   "location": "United Kingdom (HMRC regional centres; location not stated on advert)",
+   "salary": "Competitive (figure not stated)",
+   "deadline": "2026-12-08",
+   "deadline_text": "Closing on 8 Dec 2026 (HMRC careers)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: HM Revenue & Customs listed as a licensed sponsor (per Hunt UK Visa Sponsors register data; GOV.UK register CSV could not be opened this run), advert silent",
+   "fit": 7,
+   "fit_reason": "Requirements and acceptance-criteria work on HMRC's enterprise CRM alongside a Product Manager maps directly to his CRM/student-recruitment product and BA background.",
+   "jd_focus": "Work with a Product Manager on HMRC's enterprise CRM to capture business and customer needs for future eCRM products, writing requirements and acceptance criteria.",
+   "notes": "Advert lists the role as Temporary with no grade, salary or location shown — check contract type and whether it is a Civil Service post. A separate (closed) HMRC Senior BA advert said HMRC was unable to offer Skilled Worker sponsorship, so confirm sponsorship with HMRC before applying. Civil Service nationality rules and baseline security checks may apply.",
+   "url": "https://careers.hmrc.gov.uk/jobs/business-analyst-united-kingdom-e0398f5b-50cf-428f-87d9-58af7198ba77",
+   "source": "HMRC careers",
+   "legal_entity": "HM Revenue & Customs",
+   "history": [
+    {
+     "at": "2026-12-02T09:01:33Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ],
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-02",
+   "last_verified": "2026-12-02"
+  },
+  {
+   "id": "N131",
+   "stage": "To apply",
+   "alert": "🟡 Closes in 13 days",
+   "organisation": "Allianz UK",
+   "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
+   "sector": "Non-university",
+   "location": "Guildford, Milton Keynes or Birmingham (hybrid, 2 days a week in office)",
+   "salary": "Circa £55,000",
+   "deadline": "2026-12-15",
+   "deadline_text": "Closes 15 Dec 2026 (may close early); posted 1 Dec 2026",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Allianz Insurance plc on the sponsor register (per Hunt UK Visa Sponsors register data; GOV.UK register CSV could not be opened this run), advert silent",
+   "fit": 7,
+   "fit_reason": "Owning the roadmap and BAU backlogs for Dynamics 365 and field-service tools fits his product ownership of CRM/operational platforms and BA skills.",
+   "jd_focus": "Lead product strategy and roadmap for AEIS digital tools; own BAU backlogs for systems such as Dynamics 365 and Totalmobile; run Agile (Scrum/Kanban) delivery and influence stakeholders.",
+   "notes": "Gaps: insurance / financial-services or regulated-industry experience is essential. Advert text read via Hunt UK Visa Sponsors — the Allianz careers page could not be reached this run, so open the official Allianz listing before applying.",
+   "url": "https://huntukvisasponsors.com/job/product-owner-at-allianz-uk-2c54lkufbi4z",
+   "source": "Hunt UK Visa Sponsors (Allianz advert text)",
+   "legal_entity": "Allianz Insurance plc",
+   "history": [
+    {
+     "at": "2026-12-02T09:01:33Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ],
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-02",
+   "last_verified": "2026-12-02"
+  },
+  {
+   "id": "N132",
+   "stage": "To apply",
+   "alert": "🟡 Closes in 25 days",
+   "organisation": "CGI",
+   "role": "Delivery Manager / Product Owner",
+   "sector": "Non-university",
+   "location": "United Kingdom (hybrid; initially on a Glasgow programme)",
+   "salary": "Competitive",
+   "deadline": "2026-12-27",
+   "deadline_text": "Closes 27 Dec 2026; posted 27 Nov 2026",
+   "sponsorship": "⚠️ Licensed — unconfirmed: CGI IT UK Limited listed as a licensed sponsor (per Hunt UK Visa Sponsors; GOV.UK register CSV could not be opened this run), advert silent",
+   "fit": 6,
+   "fit_reason": "Roadmap, backlog and Agile delivery leadership for complex digital products matches his product-lead experience, though it is consultancy delivery rather than his own product.",
+   "jd_focus": "Set product priorities and roadmaps, lead complex digital delivery across the lifecycle and run Agile ceremonies with client stakeholders.",
+   "notes": "Gaps: UK Security Clearance (or eligibility) required — SC usually needs several years of UK residence, so check eligibility first; SAFe/PRINCE2/CSM desirable. Read via Evenbreak — confirm on CGI's own careers site before applying.",
+   "url": "https://www.evenbreak.com/job/1557769/delivery-manager-product-owner/",
+   "source": "Evenbreak (CGI advert)",
+   "legal_entity": "CGI IT UK Limited",
+   "history": [
+    {
+     "at": "2026-12-02T09:01:33Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ],
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-02",
+   "last_verified": "2026-12-02"
   }
  ]
 }
