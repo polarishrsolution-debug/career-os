@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:40:14Z",
+ "updated": "2026-12-03T10:40:19Z",
  "rows": [
   {
    "id": "T001",
@@ -1445,7 +1445,7 @@
   {
    "id": "T042",
    "stage": "To apply",
-   "alert": "🟠 Closes in 4 days",
+   "alert": "🟠 Closes in 3 days",
    "organisation": "Investigo",
    "role": "Product Owner – Insurance",
    "sector": "Non-university",
@@ -3417,7 +3417,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 37 days",
+   "alert": "🟡 Closes in 36 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -4849,7 +4849,7 @@
   {
    "id": "N075",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day(s)",
+   "alert": "🔴 Closes in 0 day(s)",
    "organisation": "UCL",
    "role": "Business Systems and Data Manager – Workplace Health (ref B30-00300)",
    "sector": "University",
@@ -5897,7 +5897,7 @@
   {
    "id": "N106",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day(s)",
+   "alert": "🔴 Closes in 0 day(s)",
    "organisation": "University of Surrey",
    "role": "Technical Integration Analyst (ref 057126)",
    "sector": "University",
@@ -6661,7 +6661,7 @@
   {
    "id": "N130",
    "stage": "To apply",
-   "alert": "🟠 Closes in 6 days",
+   "alert": "🟠 Closes in 5 days",
    "organisation": "HM Revenue & Customs (HMRC)",
    "role": "Business Analyst – Enterprise CRM (eCRM)",
    "sector": "Non-university",
@@ -6692,7 +6692,7 @@
   {
    "id": "N131",
    "stage": "To apply",
-   "alert": "🟡 Closes in 13 days",
+   "alert": "🟡 Closes in 12 days",
    "organisation": "Allianz UK",
    "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
    "sector": "Non-university",
@@ -6723,7 +6723,7 @@
   {
    "id": "N132",
    "stage": "To apply",
-   "alert": "🟡 Closes in 25 days",
+   "alert": "🟡 Closes in 24 days",
    "organisation": "CGI",
    "role": "Delivery Manager / Product Owner",
    "sector": "Non-university",
@@ -6750,6 +6750,68 @@
    "interview_datetime": "",
    "added": "2026-12-02",
    "last_verified": "2026-12-02"
+  },
+  {
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-03",
+   "last_verified": "2026-12-03",
+   "deadline": "",
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Two Circles",
+   "role": "Lead Business Analyst (CRM consulting practice)",
+   "sector": "Non-university",
+   "location": "London (on-site; occasional EMEA client travel)",
+   "salary": "Not stated",
+   "deadline_text": "No closing date stated; posted 2 Dec 2026",
+   "sponsorship": "❔ Unknown — Two Circles Limited: Hunt UK Visa Sponsors shows conflicting licence status (\"Removed\" vs \"holds a sponsor licence\"); GOV.UK register CSV could not be opened this run; advert silent",
+   "fit": 7,
+   "fit_reason": "Leading discovery and requirements across Dynamics 365/Salesforce CRM programmes maps well to his BA background and student-recruitment CRM product work.",
+   "jd_focus": "Set BA standards, templates and ways of working for a CRM consulting practice (Dynamics 365 and Salesforce), lead discovery and requirements, and coach other analysts.",
+   "notes": "Gaps: consulting/client-facing CRM delivery and hands-on Dynamics/Salesforce depth; London on-site. Verify Two Circles Limited on the GOV.UK register before applying.",
+   "url": "https://apply.workable.com/twocircles/jobs/view/862AE277AB",
+   "source": "Two Circles careers (Workable)",
+   "legal_entity": "Two Circles Limited (to verify)",
+   "id": "N133",
+   "history": [
+    {
+     "at": "2026-12-03T09:02:43Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-03",
+   "last_verified": "2026-12-03",
+   "deadline": "",
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Learnlight",
+   "role": "Revenue Systems Manager (Remote)",
+   "sector": "Non-university",
+   "location": "United Kingdom (remote)",
+   "salary": "Not stated",
+   "deadline_text": "No closing date stated; posted 25 Sep 2026, advert says interviews are being scheduled now",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Learnlight UK Limited listed as a licensed sponsor (per Hunt UK Visa Sponsors; GOV.UK register CSV could not be opened this run), advert silent",
+   "fit": 6,
+   "fit_reason": "Owning revenue process design, CRM data governance and a systems roadmap on Dynamics 365 fits his payments/CRM product ownership in an edtech/language-learning business.",
+   "jd_focus": "Own revenue process design and business logic, manage CRM and revenue data governance and configuration in Microsoft Dynamics 365, and lead the revenue tech roadmap.",
+   "notes": "Gaps: revenue operations/finance systems focus and hands-on Dynamics 365 configuration; older advert (Sep 2026) so apply quickly; confirm salary meets the Skilled Worker threshold.",
+   "url": "https://apply.workable.com/learnlight/jobs/view/B6D89DC2AF",
+   "source": "Learnlight careers (Workable)",
+   "legal_entity": "Learnlight UK Limited (to verify)",
+   "id": "N134",
+   "history": [
+    {
+     "at": "2026-12-03T09:02:43Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
   }
  ]
 }
