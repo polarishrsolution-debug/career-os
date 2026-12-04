@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:40:19Z",
+ "updated": "2026-12-04T09:39:56Z",
  "rows": [
   {
    "id": "T001",
@@ -1445,7 +1445,7 @@
   {
    "id": "T042",
    "stage": "To apply",
-   "alert": "🟠 Closes in 3 days",
+   "alert": "🔴 Closes in 2 day(s)",
    "organisation": "Investigo",
    "role": "Product Owner – Insurance",
    "sector": "Non-university",
@@ -3417,7 +3417,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 36 days",
+   "alert": "🟡 Closes in 35 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -4848,8 +4848,8 @@
   },
   {
    "id": "N075",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 day(s)",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "UCL",
    "role": "Business Systems and Data Manager – Workplace Health (ref B30-00300)",
    "sector": "University",
@@ -4875,6 +4875,10 @@
     {
      "at": "2026-11-14T08:58:19Z",
      "what": "Daily search: added"
+    },
+    {
+     "at": "2026-12-04T08:57:22Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ],
    "prep": [],
@@ -5896,8 +5900,8 @@
   },
   {
    "id": "N106",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 day(s)",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "University of Surrey",
    "role": "Technical Integration Analyst (ref 057126)",
    "sector": "University",
@@ -5922,6 +5926,10 @@
     {
      "at": "2026-11-23T09:26:01Z",
      "what": "Daily search: added (official advert verified open)"
+    },
+    {
+     "at": "2026-12-04T08:57:22Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ]
   },
@@ -6125,8 +6133,8 @@
   },
   {
    "id": "N113",
-   "stage": "Watchlist — verify licence",
-   "alert": "🟡 Closes in 9 days",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "UCAS (Universities and Colleges Admissions Service)",
    "role": "Technical Programme Manager (ref 002382)",
    "sector": "Non-university",
@@ -6151,6 +6159,10 @@
     {
      "at": "2026-11-24T09:28:22Z",
      "what": "Daily search: added (official advert verified open)"
+    },
+    {
+     "at": "2026-12-04T08:57:22Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ]
   },
@@ -6661,7 +6673,7 @@
   {
    "id": "N130",
    "stage": "To apply",
-   "alert": "🟠 Closes in 5 days",
+   "alert": "🟠 Closes in 4 days",
    "organisation": "HM Revenue & Customs (HMRC)",
    "role": "Business Analyst – Enterprise CRM (eCRM)",
    "sector": "Non-university",
@@ -6692,7 +6704,7 @@
   {
    "id": "N131",
    "stage": "To apply",
-   "alert": "🟡 Closes in 12 days",
+   "alert": "🟡 Closes in 11 days",
    "organisation": "Allianz UK",
    "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
    "sector": "Non-university",
@@ -6723,7 +6735,7 @@
   {
    "id": "N132",
    "stage": "To apply",
-   "alert": "🟡 Closes in 24 days",
+   "alert": "🟡 Closes in 23 days",
    "organisation": "CGI",
    "role": "Delivery Manager / Product Owner",
    "sector": "Non-university",
@@ -6809,6 +6821,37 @@
    "history": [
     {
      "at": "2026-12-03T09:02:43Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N135",
+   "stage": "To apply",
+   "alert": "🟡 Closes in 13 days",
+   "organisation": "Blue Cross",
+   "role": "Business Analyst - CRM",
+   "sector": "Non-university",
+   "location": "Burford, Oxfordshire (hybrid)",
+   "salary": "£39,515 – £42,489 per year",
+   "deadline": "2026-12-17",
+   "deadline_text": "Closes 17 Dec 2026 (application deadline on Blue Cross careers site)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Blue Cross on the register (Skilled Worker, A-rated, per sponsorlist.co.uk mirror of GOV.UK register; GOV.UK CSV could not be opened this run), advert silent",
+   "fit": 7,
+   "fit_reason": "A CRM-focused business analyst role in the Information Services team suits his BA background and his product ownership of student recruitment/CRM in SAMS360.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Business analysis for Blue Cross's CRM within Information Services: requirements, process and CRM improvement work (full duties are in the linked JD PDF with CRM addendum).",
+   "notes": "Gaps: fixed-term contract (length not stated) and salary band £39.5k–£42.5k — check the offered salary meets the Skilled Worker threshold and the going rate for the SOC code, and ask Blue Cross whether they will sponsor this vacancy. Read the JD PDF for the CRM platform used.",
+   "url": "https://jobs.bluecross.org.uk/postings/b8f16ea5-08f6-4730-b31f-624c0e9cb6bd",
+   "source": "Blue Cross careers site",
+   "added": "2026-12-04",
+   "legal_entity": "Blue Cross (registered charity; name as on sponsor register)",
+   "last_verified": "2026-12-04",
+   "history": [
+    {
+     "at": "2026-12-04T08:57:22Z",
      "what": "Daily search: added (official advert verified open)"
     }
    ]
