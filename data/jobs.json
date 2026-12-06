@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:39:51Z",
+ "updated": "2026-12-06T09:39:54Z",
  "rows": [
   {
    "id": "T001",
@@ -1445,7 +1445,7 @@
   {
    "id": "T042",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "Investigo",
    "role": "Product Owner – Insurance",
    "sector": "Non-university",
@@ -3417,7 +3417,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 34 days",
+   "alert": "🟡 Closes in 33 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -6677,7 +6677,7 @@
   {
    "id": "N130",
    "stage": "To apply",
-   "alert": "🟠 Closes in 3 days",
+   "alert": "🔴 Closes in 2 days",
    "organisation": "HM Revenue & Customs (HMRC)",
    "role": "Business Analyst – Enterprise CRM (eCRM)",
    "sector": "Non-university",
@@ -6708,7 +6708,7 @@
   {
    "id": "N131",
    "stage": "To apply",
-   "alert": "🟡 Closes in 10 days",
+   "alert": "🟡 Closes in 9 days",
    "organisation": "Allianz UK",
    "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
    "sector": "Non-university",
@@ -6739,7 +6739,7 @@
   {
    "id": "N132",
    "stage": "To apply",
-   "alert": "🟡 Closes in 22 days",
+   "alert": "🟡 Closes in 21 days",
    "organisation": "CGI",
    "role": "Delivery Manager / Product Owner",
    "sector": "Non-university",
@@ -6832,7 +6832,7 @@
   {
    "id": "N135",
    "stage": "To apply",
-   "alert": "🟡 Closes in 12 days",
+   "alert": "🟡 Closes in 11 days",
    "organisation": "Blue Cross",
    "role": "Business Analyst - CRM",
    "sector": "Non-university",
@@ -6887,6 +6887,223 @@
    "history": [
     {
      "at": "2026-12-05T09:14:09Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N137",
+   "stage": "To apply",
+   "alert": "🟡 Closes in 30 days",
+   "organisation": "Experian",
+   "role": "Product Manager – B2B – Fintech (Consumer Information & Intelligent Document Processing platform)",
+   "sector": "Non-university",
+   "location": "London (hybrid, 2 days/week in office)",
+   "salary": "Not stated (internal grade D)",
+   "deadline": "2027-01-05",
+   "deadline_text": "Official advert gives no closing date; Tarve mirror lists 'Apply by 5 January 2027' (posted 19 Nov 2026, last verified 6 Dec 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: EXPERIAN LIMITED (Nottingham, Skilled Worker) on the register, advert silent",
+   "fit": 7,
+   "fit_reason": "B2B data/platform product with explicit AI, ML and automation remit, business cases and KPI-led prioritisation, which maps well to SAMS360 platform ownership, MSc Data Science and AI/automation work; fintech domain is the main stretch.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own strategy, vision and roadmap for Consumer Information and IDP platform; market/customer discovery; business cases, ROI and pricing; product KPIs; apply AI/ML/automation; manage commercial, operational and regulatory risk with Sales, Tech, Compliance, Data Science.",
+   "notes": "Gaps: no direct financial-services/fintech B2B product experience; limited pricing/commercial P&L evidence; London-based hybrid (relocation or commute from Sheffield).",
+   "url": "https://jobs.experian.com/job/product-manager-b2b-fintech-in-london-england-jid-6627",
+   "source": "WebSearch for Experian product roles; dates via tarve.co.uk mirror (https://tarve.co.uk/jobs/product-manager-b2b-fintech-experian-ltd-15da1b3a)",
+   "added": "2026-12-06",
+   "legal_entity": "EXPERIAN LIMITED, Nottingham, Skilled Worker route — per Tarve's check against a sponsor-register dataset dated 5 Dec 2026 (GOV.UK register page itself could not be fetched in this session)",
+   "last_verified": "2026-12-06",
+   "history": [
+    {
+     "at": "2026-12-06T09:12:27Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N138",
+   "stage": "To apply",
+   "alert": "🟡 Closes in 30 days",
+   "organisation": "Experian",
+   "role": "Product Manager – Open Banking & Transaction Intelligence",
+   "sector": "Non-university",
+   "location": "London (hybrid, 2 days/week in office)",
+   "salary": "Not stated (Grade D/EB8, bonus)",
+   "deadline": "2027-01-05",
+   "deadline_text": "Official advert gives no closing date; Tarve mirror lists 'Apply by 5 January 2027' (posted 30 Nov 2026, last verified 6 Dec 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: EXPERIAN LIMITED (Nottingham, Skilled Worker) on the register, advert silent",
+   "fit": 6,
+   "fit_reason": "Data-driven API product (consent journeys, categorisation, enrichment with data science) suits the candidate's SQL/API/integration, payments and data science skills, but asks for proven Open Banking/financial-services PM experience.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own vision/roadmap for Open Banking and transaction categorisation products; improve consent conversion, data quality and bank connectivity; lead categorisation/enrichment/affordability work with engineering and data science; business cases, pricing input; FCA/Open Banking compliance with legal and risk.",
+   "notes": "Gaps: no Open Banking/AISP or credit-risk domain experience; no transaction-level financial data experience beyond student payments; London hybrid.",
+   "url": "https://jobs.experian.com/job/product-manager-open-banking-and-transaction-intelligence-in-london-england-jid-6690",
+   "source": "WebSearch (jobs.experian.com); dates via tarve.co.uk mirror (https://tarve.co.uk/jobs/product-manager-open-banking-and-transaction-intelligence-experian-ltd-7b5b40cf)",
+   "added": "2026-12-06",
+   "legal_entity": "EXPERIAN LIMITED, Nottingham, Skilled Worker route — per Tarve's check against a sponsor-register dataset dated 5 Dec 2026 (GOV.UK register page itself could not be fetched in this session)",
+   "last_verified": "2026-12-06",
+   "history": [
+    {
+     "at": "2026-12-06T09:12:27Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N139",
+   "stage": "To apply",
+   "alert": "🟡 Closes in 22 days",
+   "organisation": "Experian",
+   "role": "Senior Product Owner – Open Banking",
+   "sector": "Non-university",
+   "location": "London (hybrid, 2 days/week in office)",
+   "salary": "Not stated (Grade D/EB8, bonus)",
+   "deadline": "2026-12-28",
+   "deadline_text": "Official advert gives no closing date; Tarve mirror lists closing 28 December 2026 (posted 26 Nov 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: EXPERIAN LIMITED (Nottingham, Skilled Worker) on the register, advert silent",
+   "fit": 6,
+   "fit_reason": "Senior Agile PO role leading and coaching a team of POs with data/metrics-driven delivery across UK and India teams matches the candidate's 12-person team leadership and Jira/Agile ownership, but needs fintech/Open Banking domain depth.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own domain roadmap and backlog across Open Banking, affordability and credit risk; PO for a Scrum team; lead/coach a team of Product Owners; promote AI-enabled tools; use delivery metrics; ensure FCA, Consumer Duty, GDPR and Open Banking compliance.",
+   "notes": "Gaps: no financial-services/Open Banking/credit-risk experience; no FCA regulatory product exposure; London hybrid. Overlaps heavily with the Experian PM Open Banking role — likely apply to one.",
+   "url": "https://jobs.experian.com/job/senior-product-owner-open-banking-in-london-england-jid-6324",
+   "source": "tarve.co.uk visa-sponsored listing (https://tarve.co.uk/jobs/senior-product-owner-open-banking-experian-ltd-6c4001c3), then official jobs.experian.com advert",
+   "added": "2026-12-06",
+   "legal_entity": "EXPERIAN LIMITED, Nottingham, Skilled Worker route — per Tarve listing (register dataset) as of 28 Nov 2026 (GOV.UK register page itself could not be fetched in this session)",
+   "last_verified": "2026-12-06",
+   "history": [
+    {
+     "at": "2026-12-06T09:12:27Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N140",
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Study Group",
+   "role": "Product Manager (University Segment products)",
+   "sector": "Non-university",
+   "location": "Brighton head office / UK remote",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "Rolling recruitment, no closing date; apply ASAP. Posting date not shown on official advert — could not confirm it was posted within the last 60 days",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Study Group Limited (Brighton, Skilled Worker, A-rated) on the register, advert silent",
+   "fit": 8,
+   "fit_reason": "International-education product role serving university partners and international students (pain-point research, roadmaps, business cases, launches) closely matches SAMS360 student recruitment/CRM work with universities and Shikho edtech background.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Research needs of university partners, sponsors and international students; own roadmaps and product definition docs; lead end-to-end design/development of University Segment products; build business cases; secure partner approval, coordinate launches, hand over to BAU; monitor portfolio P&L.",
+   "notes": "Gaps: role leans toward academic programme/curriculum product design (pathway programmes, UK entry requirements) rather than software; P&L ownership; posting age unverified — confirm the advert is current before investing time.",
+   "url": "https://studygroupuk.applytojob.com/apply/2bOTxBMs0g/Product-Manager",
+   "source": "WebSearch for edtech/international-education suppliers; official JazzHR advert",
+   "added": "2026-12-06",
+   "legal_entity": "Study Group Limited, Brighton — Worker (Skilled Worker), A rating, per sponsorlist.co.uk mirror of GOV.UK register (data dated 27 Nov 2026)",
+   "last_verified": "2026-12-06",
+   "history": [
+    {
+     "at": "2026-12-06T09:12:27Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N141",
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Menzies LLP",
+   "role": "Senior Business Analyst – Specialist Advisory (Restructuring & Insolvency)",
+   "sector": "Non-university",
+   "location": "Cardiff office (hybrid, full time)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date stated. The official Pinpoint advert is live with Apply Now. An aggregator listed it as added 2026-11-30.",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Menzies LLP on the register, advert silent",
+   "fit": 6,
+   "fit_reason": "This is a senior BA and process-improvement role that drives technology adoption and efficiency in a professional-services team, which suits the candidate's BA, automation and change background. However, the domain is insolvency rather than edtech or CRM.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Review and improve operational processes in the Restructuring & Insolvency team. Find efficiency gains and better use of technology. Combine business analysis, process improvement and change management to design and implement practical solutions with the teams.",
+   "notes": "Gaps: The candidate has no accountancy or insolvency domain knowledge. The salary is unstated and must meet the Skilled Worker threshold (the aggregator estimates the SOC 2431 going rate at about £50,200, which I have not verified). The official advert body showed empty responsibility and skills sections, so the duties above come from the aggregator copy. The advert says nothing on sponsorship.",
+   "url": "https://menzies.pinpointhq.com/postings/9ba8112e-fa14-49cc-9eec-9587fb284eef",
+   "source": "Hunt UK Visa Sponsors listing (added 30 Nov 2026), traced to Menzies' official Pinpoint ATS page",
+   "added": "2026-12-06",
+   "legal_entity": "Menzies LLP (London). Checked on the Tarve sponsor-register mirror (tarve.co.uk/sponsors/company/menzies-llp): Skilled Worker route, rating A, licence checked 2026-11-28. Not checked against the gov.uk CSV directly.",
+   "last_verified": "2026-12-06",
+   "history": [
+    {
+     "at": "2026-12-06T09:12:27Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N142",
+   "stage": "To apply",
+   "alert": "🟡 Closes in 19 days",
+   "organisation": "Tribal Group",
+   "role": "Professional Services Consultant – Dynamics (ref RAF-3040-26)",
+   "sector": "Non-university",
+   "location": "UK Remote (Tribal HQ is in Sheffield)",
+   "salary": "£45,000 – £55,000",
+   "deadline": "2026-12-25",
+   "deadline_text": "Deadline: 12:00 25 December 2026 (per Tribal careers page)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Tribal Group Plc (Sheffield) is on the register as a Worker sponsor (A rating, Skilled Worker), but the careers listing says nothing about sponsorship. Checked via the sponsorlist.co.uk mirror (synced 27 Nov 2026) because GOV.UK was blocked here. The full advert (Formstack) could not be opened.",
+   "fit": 7,
+   "fit_reason": "Implementation and professional-services consulting for a UK student-systems/HE software vendor fits the candidate's SAMS360 HE SaaS, CRM and BA/integration background, and the employer is headquartered in Sheffield.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Customer-facing professional services (implementation/consultancy) on Tribal's Microsoft Dynamics-based offering for education customers. Inferred from the title and Tribal's PS consultant roles; the full JD was not readable.",
+   "notes": "Gaps: no evidence of hands-on Microsoft Dynamics 365 configuration in the profile. The full JD/requirements could not be opened (the Formstack apply link was blocked), so duties and sponsorship wording are unverified. A £45k–£55k salary may fall below the going rate for some SOC codes (e.g. 2134 ~£54.7k) unless placed in 2431 or at new-entrant rate, so confirm SOC and CoS willingness with Tribal. Posting date not shown; RAF number 3040 is newer than the existing RAF-3026 role, so it is recent.",
+   "url": "https://www.tribalgroup.com/careers",
+   "source": "Tribal Group official careers page (tribalgroup.com/careers, listing shows title, salary, UK Remote, deadline; 'Read more and apply' goes to tribalgroup.formstack.com form raf_3040_26_professional_services_consultant_dynamics)",
+   "added": "2026-12-06",
+   "legal_entity": "Tribal Group Plc, Sheffield. Worker sponsor, A rating, Skilled Worker route, per sponsorlist.co.uk mirror of the GOV.UK register (data dated 27 Nov 2026). Hunt UK Visa Sponsors also lists Tribal Group as a licence holder. The GOV.UK CSV was not reachable (egress blocked).",
+   "last_verified": "2026-12-06",
+   "history": [
+    {
+     "at": "2026-12-06T09:12:27Z",
+     "what": "Daily search: added (official advert verified open)"
+    }
+   ]
+  },
+  {
+   "id": "N143",
+   "stage": "To apply",
+   "alert": "🟠 Closes in 5 days",
+   "organisation": "Tribal Group",
+   "role": "Product Owner – SITS (ref RAF-3053-26)",
+   "sector": "Non-university",
+   "location": "UK Remote (Tribal HQ is in Sheffield)",
+   "salary": "£45,000 – £50,000",
+   "deadline": "2026-12-11",
+   "deadline_text": "Deadline: 12:00 11 December 2026 (per Tribal careers page)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Tribal Group Plc (Sheffield) is on the register as a Worker sponsor (A rating, Skilled Worker), but the careers listing says nothing about sponsorship. Checked via the sponsorlist.co.uk mirror (synced 27 Nov 2026) because GOV.UK was blocked here. The full advert (Formstack) could not be opened.",
+   "fit": 8,
+   "fit_reason": "Product ownership of SITS, the UK's dominant HE student information system, maps directly onto the candidate's product lead role on SAMS360 HE student-lifecycle software, plus BA/Agile backlog skills.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Product Owner for Tribal's SITS:Vision HE student records system (backlog ownership, requirements and prioritisation for the SITS product). Inferred from the title; the full JD was not readable.",
+   "notes": "Gaps: no direct SITS:Vision experience, and UK HE regulatory/statutory-return context (HESA Data Futures, UCAS) may be expected. The full JD could not be opened (Formstack blocked). The salary cap of £50k may be below the going rate for SOC 2134 (~£54.7k) unless the new-entrant or another SOC route applies, so confirm with Tribal. Closes soon (11 Dec).",
+   "url": "https://www.tribalgroup.com/careers",
+   "source": "Tribal Group official careers page (tribalgroup.com/careers, listing shows title, salary, UK Remote, deadline; apply via tribalgroup.formstack.com form raf_3053_26_product_owner_sits)",
+   "added": "2026-12-06",
+   "legal_entity": "Tribal Group Plc, Sheffield. Worker sponsor, A rating, Skilled Worker route, per sponsorlist.co.uk mirror of the GOV.UK register (data dated 27 Nov 2026). The GOV.UK CSV was not reachable (egress blocked).",
+   "last_verified": "2026-12-06",
+   "history": [
+    {
+     "at": "2026-12-06T09:12:27Z",
      "what": "Daily search: added (official advert verified open)"
     }
    ]
