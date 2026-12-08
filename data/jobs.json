@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:39:47Z",
+ "updated": "2026-12-08T09:39:50Z",
  "rows": [
   {
    "id": "T001",
@@ -3422,7 +3422,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 32 days",
+   "alert": "🟡 Closes in 31 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -6682,7 +6682,7 @@
   {
    "id": "N130",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days (today)",
    "organisation": "HM Revenue & Customs (HMRC)",
    "role": "Business Analyst – Enterprise CRM (eCRM)",
    "sector": "Non-university",
@@ -6713,7 +6713,7 @@
   {
    "id": "N131",
    "stage": "To apply",
-   "alert": "🟡 Closes in 8 days",
+   "alert": "🟠 Closes in 7 days",
    "organisation": "Allianz UK",
    "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
    "sector": "Non-university",
@@ -6744,7 +6744,7 @@
   {
    "id": "N132",
    "stage": "To apply",
-   "alert": "🟡 Closes in 20 days",
+   "alert": "🟡 Closes in 19 days",
    "organisation": "CGI",
    "role": "Delivery Manager / Product Owner",
    "sector": "Non-university",
@@ -6837,7 +6837,7 @@
   {
    "id": "N135",
    "stage": "To apply",
-   "alert": "🟡 Closes in 10 days",
+   "alert": "🟡 Closes in 9 days",
    "organisation": "Blue Cross",
    "role": "Business Analyst - CRM",
    "sector": "Non-university",
@@ -6903,7 +6903,7 @@
   {
    "id": "N137",
    "stage": "To apply",
-   "alert": "🟡 Closes in 29 days",
+   "alert": "🟡 Closes in 28 days",
    "organisation": "Experian",
    "role": "Product Manager – B2B – Fintech (Consumer Information & Intelligent Document Processing platform)",
    "sector": "Non-university",
@@ -6934,7 +6934,7 @@
   {
    "id": "N138",
    "stage": "To apply",
-   "alert": "🟡 Closes in 29 days",
+   "alert": "🟡 Closes in 28 days",
    "organisation": "Experian",
    "role": "Product Manager – Open Banking & Transaction Intelligence",
    "sector": "Non-university",
@@ -6965,7 +6965,7 @@
   {
    "id": "N139",
    "stage": "To apply",
-   "alert": "🟡 Closes in 21 days",
+   "alert": "🟡 Closes in 20 days",
    "organisation": "Experian",
    "role": "Senior Product Owner – Open Banking",
    "sector": "Non-university",
@@ -7058,7 +7058,7 @@
   {
    "id": "N142",
    "stage": "To apply",
-   "alert": "🟡 Closes in 18 days",
+   "alert": "🟡 Closes in 17 days",
    "organisation": "Tribal Group",
    "role": "Professional Services Consultant – Dynamics (ref RAF-3040-26)",
    "sector": "Non-university",
@@ -7089,7 +7089,7 @@
   {
    "id": "N143",
    "stage": "To apply",
-   "alert": "🟠 Closes in 4 days",
+   "alert": "🟠 Closes in 3 days",
    "organisation": "Tribal Group",
    "role": "Product Owner – SITS (ref RAF-3053-26)",
    "sector": "Non-university",
@@ -7120,7 +7120,7 @@
   {
    "id": "N144",
    "stage": "To apply",
-   "alert": "🟡 Closes in 29 days",
+   "alert": "🟡 Closes in 28 days",
    "organisation": "Datatonic",
    "role": "AI Solutions Product Owner",
    "sector": "Non-university",
