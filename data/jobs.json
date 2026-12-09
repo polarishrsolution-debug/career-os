@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:39:50Z",
+ "updated": "2026-12-09T09:39:44Z",
  "rows": [
   {
    "id": "T001",
@@ -3422,7 +3422,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 31 days",
+   "alert": "🟡 Closes in 30 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -6681,8 +6681,8 @@
   },
   {
    "id": "N130",
-   "stage": "To apply",
-   "alert": "🔴 Closes in 0 days (today)",
+   "stage": "Closed",
+   "alert": "⚫ Deadline passed",
    "organisation": "HM Revenue & Customs (HMRC)",
    "role": "Business Analyst – Enterprise CRM (eCRM)",
    "sector": "Non-university",
@@ -6702,6 +6702,10 @@
     {
      "at": "2026-12-02T09:01:33Z",
      "what": "Daily search: added (official advert verified open)"
+    },
+    {
+     "at": "2026-12-09T09:02:34Z",
+     "what": "Daily search: deadline passed — marked closed"
     }
    ],
    "submission": "Not started",
@@ -6713,7 +6717,7 @@
   {
    "id": "N131",
    "stage": "To apply",
-   "alert": "🟠 Closes in 7 days",
+   "alert": "🟠 Closes in 6 days",
    "organisation": "Allianz UK",
    "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
    "sector": "Non-university",
@@ -6744,7 +6748,7 @@
   {
    "id": "N132",
    "stage": "To apply",
-   "alert": "🟡 Closes in 19 days",
+   "alert": "🟡 Closes in 18 days",
    "organisation": "CGI",
    "role": "Delivery Manager / Product Owner",
    "sector": "Non-university",
@@ -6837,7 +6841,7 @@
   {
    "id": "N135",
    "stage": "To apply",
-   "alert": "🟡 Closes in 9 days",
+   "alert": "🟡 Closes in 8 days",
    "organisation": "Blue Cross",
    "role": "Business Analyst - CRM",
    "sector": "Non-university",
@@ -6903,7 +6907,7 @@
   {
    "id": "N137",
    "stage": "To apply",
-   "alert": "🟡 Closes in 28 days",
+   "alert": "🟡 Closes in 27 days",
    "organisation": "Experian",
    "role": "Product Manager – B2B – Fintech (Consumer Information & Intelligent Document Processing platform)",
    "sector": "Non-university",
@@ -6934,7 +6938,7 @@
   {
    "id": "N138",
    "stage": "To apply",
-   "alert": "🟡 Closes in 28 days",
+   "alert": "🟡 Closes in 27 days",
    "organisation": "Experian",
    "role": "Product Manager – Open Banking & Transaction Intelligence",
    "sector": "Non-university",
@@ -6965,7 +6969,7 @@
   {
    "id": "N139",
    "stage": "To apply",
-   "alert": "🟡 Closes in 20 days",
+   "alert": "🟡 Closes in 19 days",
    "organisation": "Experian",
    "role": "Senior Product Owner – Open Banking",
    "sector": "Non-university",
@@ -7058,7 +7062,7 @@
   {
    "id": "N142",
    "stage": "To apply",
-   "alert": "🟡 Closes in 17 days",
+   "alert": "🟡 Closes in 16 days",
    "organisation": "Tribal Group",
    "role": "Professional Services Consultant – Dynamics (ref RAF-3040-26)",
    "sector": "Non-university",
@@ -7089,7 +7093,7 @@
   {
    "id": "N143",
    "stage": "To apply",
-   "alert": "🟠 Closes in 3 days",
+   "alert": "🔴 Closes in 2 days",
    "organisation": "Tribal Group",
    "role": "Product Owner – SITS (ref RAF-3053-26)",
    "sector": "Non-university",
@@ -7120,7 +7124,7 @@
   {
    "id": "N144",
    "stage": "To apply",
-   "alert": "🟡 Closes in 28 days",
+   "alert": "🟡 Closes in 27 days",
    "organisation": "Datatonic",
    "role": "AI Solutions Product Owner",
    "sector": "Non-university",
@@ -7176,6 +7180,99 @@
     {
      "at": "2026-12-07T09:00:51Z",
      "what": "Daily search: added to watchlist (aggregator listing open; official advert and licence not yet verified)"
+    }
+   ]
+  },
+  {
+   "id": "N146",
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "KPMG UK",
+   "role": "Product Owner – Tax & Legal Technology",
+   "sector": "Non-university",
+   "location": "Glasgow (Hunt listing) or Birmingham (KPMG careers page); hybrid, 2 days a week in office",
+   "salary": "Not stated (Manager grade)",
+   "deadline": "",
+   "deadline_text": "No closing date shown; Hunt UK Visa Sponsors lists it as added 25 Nov 2026 and still live",
+   "sponsorship": "⚠️ Licensed — unconfirmed: KPMG LLP (KPMG UK) on the register per Hunt UK Visa Sponsors' copy, advert silent",
+   "fit": 7,
+   "fit_reason": "An in-house product-owner role that owns vision, roadmap, backlog and budget and coaches junior POs and BAs, which mirrors his SAMS360 product lead and BA background.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own product vision and roadmap for KPMG's Tax & Legal Technology products, keep a prioritised backlog, write user stories and acceptance criteria, coordinate several Scrum teams, manage product budgets, and integrate AI capabilities.",
+   "notes": "Gaps: no tax or legal domain experience; scaled-agile across multiple Scrum teams and AI integration are expected. Salary not stated, so check it meets the SOC going rate. Location differs between sources (Glasgow vs Birmingham); KPMG page says they are open to talent across the country. KPMG's own page (vacancy 106755) was read as a stored copy without a closing date, so confirm it is still live before applying. GOV.UK register could not be opened from here.",
+   "url": "https://www.kpmgcareers.co.uk/Vacancies/ProductOwnerTaxTechnology/106755",
+   "source": "Hunt UK Visa Sponsors listing; KPMG careers page",
+   "added": "2026-12-09",
+   "legal_entity": "KPMG LLP (inferred from Hunt UK Visa Sponsors' register link 'kpmg-llp'); listed as a licensed sponsor. GOV.UK register not reachable from here.",
+   "last_verified": "2026-12-09",
+   "history": [
+    {
+     "at": "2026-12-09T09:02:34Z",
+     "what": "Daily search: added (KPMG advert read; open status per Hunt UK Visa Sponsors 'still live')"
+    }
+   ]
+  },
+  {
+   "id": "N147",
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Experian",
+   "role": "Data Product Manager – Data Platform",
+   "sector": "Non-university",
+   "location": "London, hybrid (40% office)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date shown; posted 30 Nov 2026, still live per Hunt UK Visa Sponsors",
+   "sponsorship": "⚠️ Licensed — unconfirmed: EXPERIAN LIMITED on the register per Hunt UK Visa Sponsors' copy, advert silent",
+   "fit": 7,
+   "fit_reason": "A data-product role setting roadmap and product-ownership standards for a data platform, which uses his MSc Data Science and product lead experience.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Build a prioritised data-product strategy and roadmap for Experian's Data Platform, set product ownership standards, manage risks and measure value, and influence senior stakeholders.",
+   "notes": "Gaps: significant data-product, data-governance and data-migration experience is expected; his platform work is HE software rather than enterprise data platforms. Salary not stated, so check the going rate. The official Experian advert could not be opened from here; confirm on Experian's careers site before applying. He already tracks other Experian roles (N137–N139).",
+   "url": "https://huntukvisasponsors.com/job/data-product-manager-data-platform-ecuaggaa0r0c",
+   "source": "Hunt UK Visa Sponsors listing (official Experian advert not reachable)",
+   "added": "2026-12-09",
+   "legal_entity": "EXPERIAN LIMITED, licensed sponsor per Hunt UK Visa Sponsors' copy of the register. GOV.UK not reachable from here.",
+   "last_verified": "2026-12-09",
+   "history": [
+    {
+     "at": "2026-12-09T09:02:34Z",
+     "what": "Daily search: added (listing verified open via Hunt UK Visa Sponsors; official advert could not be opened)"
+    }
+   ]
+  },
+  {
+   "id": "N148",
+   "stage": "To apply",
+   "alert": "🟠 Closes in 5 days",
+   "organisation": "Inforcer",
+   "role": "Implementation Manager – UK",
+   "sector": "Non-university",
+   "location": "Richmond (London)",
+   "salary": "Not stated",
+   "deadline": "2026-12-14",
+   "deadline_text": "Closes 14 December 2026 (per Tarve listing; posted 15 Oct 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Inforcer Ltd on the register (Skilled Worker route) per Tarve's copy, advert silent",
+   "fit": 6,
+   "fit_reason": "A SaaS implementation role (client onboarding, training, mentoring junior implementers) that draws on his rollout of SAMS360 to institutions, in a very-high-priority SaaS SME.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Manage multiple client implementations of Inforcer's Microsoft 365 management platform for MSPs, host webinars and group training, and mentor junior implementation managers.",
+   "notes": "Gaps: asks for 3+ years as an Implementation Manager and preferably Microsoft 365 / MSP product experience. Salary not stated, so check it meets the going rate. Open status is from Tarve's stored copy (22 Nov 2026); the official advert could not be opened from here, so confirm it is still open before applying — closes in days.",
+   "url": "https://tarve.co.uk/jobs/implementation-manager-uk-inforcer-752f7149",
+   "source": "Tarve listing (official Inforcer advert not reachable)",
+   "added": "2026-12-09",
+   "legal_entity": "Inforcer Ltd, Skilled Worker route, per Tarve's copy of the register (verified 16 Nov 2026). GOV.UK not reachable from here.",
+   "last_verified": "2026-12-09",
+   "history": [
+    {
+     "at": "2026-12-09T09:02:34Z",
+     "what": "Daily search: added (listing verified open via Tarve copy; official advert could not be opened)"
     }
    ]
   }
