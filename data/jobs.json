@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:39:44Z",
+ "updated": "2026-12-10T09:39:42Z",
  "rows": [
   {
    "id": "T001",
@@ -3422,7 +3422,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 30 days",
+   "alert": "🟡 Closes in 29 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -6717,7 +6717,7 @@
   {
    "id": "N131",
    "stage": "To apply",
-   "alert": "🟠 Closes in 6 days",
+   "alert": "🟠 Closes in 5 days",
    "organisation": "Allianz UK",
    "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
    "sector": "Non-university",
@@ -6748,7 +6748,7 @@
   {
    "id": "N132",
    "stage": "To apply",
-   "alert": "🟡 Closes in 18 days",
+   "alert": "🟡 Closes in 17 days",
    "organisation": "CGI",
    "role": "Delivery Manager / Product Owner",
    "sector": "Non-university",
@@ -6841,7 +6841,7 @@
   {
    "id": "N135",
    "stage": "To apply",
-   "alert": "🟡 Closes in 8 days",
+   "alert": "🟠 Closes in 7 days",
    "organisation": "Blue Cross",
    "role": "Business Analyst - CRM",
    "sector": "Non-university",
@@ -6907,7 +6907,7 @@
   {
    "id": "N137",
    "stage": "To apply",
-   "alert": "🟡 Closes in 27 days",
+   "alert": "🟡 Closes in 26 days",
    "organisation": "Experian",
    "role": "Product Manager – B2B – Fintech (Consumer Information & Intelligent Document Processing platform)",
    "sector": "Non-university",
@@ -6938,7 +6938,7 @@
   {
    "id": "N138",
    "stage": "To apply",
-   "alert": "🟡 Closes in 27 days",
+   "alert": "🟡 Closes in 26 days",
    "organisation": "Experian",
    "role": "Product Manager – Open Banking & Transaction Intelligence",
    "sector": "Non-university",
@@ -6969,7 +6969,7 @@
   {
    "id": "N139",
    "stage": "To apply",
-   "alert": "🟡 Closes in 19 days",
+   "alert": "🟡 Closes in 18 days",
    "organisation": "Experian",
    "role": "Senior Product Owner – Open Banking",
    "sector": "Non-university",
@@ -7062,7 +7062,7 @@
   {
    "id": "N142",
    "stage": "To apply",
-   "alert": "🟡 Closes in 16 days",
+   "alert": "🟡 Closes in 15 days",
    "organisation": "Tribal Group",
    "role": "Professional Services Consultant – Dynamics (ref RAF-3040-26)",
    "sector": "Non-university",
@@ -7093,7 +7093,7 @@
   {
    "id": "N143",
    "stage": "To apply",
-   "alert": "🔴 Closes in 2 days",
+   "alert": "🔴 Closes in 1 day",
    "organisation": "Tribal Group",
    "role": "Product Owner – SITS (ref RAF-3053-26)",
    "sector": "Non-university",
@@ -7124,7 +7124,7 @@
   {
    "id": "N144",
    "stage": "To apply",
-   "alert": "🟡 Closes in 27 days",
+   "alert": "🟡 Closes in 26 days",
    "organisation": "Datatonic",
    "role": "AI Solutions Product Owner",
    "sector": "Non-university",
@@ -7248,7 +7248,7 @@
   {
    "id": "N148",
    "stage": "To apply",
-   "alert": "🟠 Closes in 5 days",
+   "alert": "🟠 Closes in 4 days",
    "organisation": "Inforcer",
    "role": "Implementation Manager – UK",
    "sector": "Non-university",
@@ -7273,6 +7273,130 @@
     {
      "at": "2026-12-09T09:02:34Z",
      "what": "Daily search: added (listing verified open via Tarve copy; official advert could not be opened)"
+    }
+   ]
+  },
+  {
+   "id": "N149",
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Investec",
+   "role": "Product Manager – Payments",
+   "sector": "Non-university",
+   "location": "London (hybrid, 4 days office)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date shown (added 2 Dec 2026; still live per Hunt UK Visa Sponsors on 10 Dec 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Investec Bank plc on the register (per Hunt UK Visa Sponsors' copy), advert silent",
+   "fit": 6,
+   "fit_reason": "Payments product management (domestic/international/bulk payments, collections, pricing, governance) draws on his SAMS Pay product ownership and fintech-adjacent delivery in a very-high-priority banking sector.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Day-to-day management of Investec corporate payment products: performance, pricing, product documentation and governance across domestic, international and bulk payments and collections.",
+   "notes": "Gaps: expects banking product management experience and payment-scheme knowledge (Faster Payments, CHAPS, Bacs, SWIFT, SEPA) plus Consumer Duty awareness. Salary not stated, so check it meets the going rate. Official Investec advert could not be opened from here — confirm it is live on Investec careers before applying.",
+   "url": "https://huntukvisasponsors.com/job/product-manager-payments-at-investec-bhphglon2tgp",
+   "source": "Hunt UK Visa Sponsors (official Investec advert not reachable)",
+   "added": "2026-12-10",
+   "legal_entity": "Investec Bank plc (per Hunt UK Visa Sponsors' register data). GOV.UK register not reachable from here.",
+   "last_verified": "2026-12-10",
+   "history": [
+    {
+     "at": "2026-12-10T09:02:17Z",
+     "what": "Daily search: added (listing verified live via Hunt UK Visa Sponsors; official advert could not be opened)"
+    }
+   ]
+  },
+  {
+   "id": "N150",
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Deltatre",
+   "role": "Product Owner (FORGE CMS)",
+   "sector": "Non-university",
+   "location": "London (must be UK-based)",
+   "salary": "Not stated",
+   "deadline": "",
+   "deadline_text": "No closing date shown (added 9 Dec 2026; still live per Hunt UK Visa Sponsors)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Deltatre Limited on the register (per Hunt UK Visa Sponsors' copy), advert silent",
+   "fit": 6,
+   "fit_reason": "A hands-on Product Owner role (roadmap, backlog, epics/acceptance criteria, scrum ceremonies, customer discovery) for a B2B SaaS platform, matching his product ownership of SAMS360.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own the roadmap and backlog for FORGE, a sports publishing CMS; write epics and acceptance criteria, run scrum ceremonies and do customer discovery.",
+   "notes": "Gaps: sports media / CMS domain is new; asks for 3–5 years as PM/PO on digital web or mobile products. Salary not stated; Hunt notes the employer issued few or no visas recently. Official Deltatre advert not opened — confirm on Deltatre careers before applying.",
+   "url": "https://huntukvisasponsors.com/job/product-owner-at-deltatre-gvipfqjfdcg",
+   "source": "Hunt UK Visa Sponsors (official Deltatre advert not reachable)",
+   "added": "2026-12-10",
+   "legal_entity": "Deltatre Limited (per Hunt UK Visa Sponsors' register data). GOV.UK register not reachable from here.",
+   "last_verified": "2026-12-10",
+   "history": [
+    {
+     "at": "2026-12-10T09:02:17Z",
+     "what": "Daily search: added (listing verified live via Hunt UK Visa Sponsors; official advert could not be opened)"
+    }
+   ]
+  },
+  {
+   "id": "N151",
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Pay.UK",
+   "role": "Senior Product Manager (retail payment services)",
+   "sector": "Non-university",
+   "location": "London (hybrid, min 40% office)",
+   "salary": "Not stated (12% pension, discretionary bonus)",
+   "deadline": "",
+   "deadline_text": "No closing date shown; official Greenhouse advert shows an open application form (tagged \"New\")",
+   "sponsorship": "❔ Unknown — Pay.UK Ltd not matched on the register in an earlier check (see N086); advert silent",
+   "fit": 6,
+   "fit_reason": "Product strategy, roadmaps and business cases for UK retail payment services fit his payments (SAMS Pay) and product-lead experience, in a very-high-priority payments sector.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own product strategy and priorities for UK retail payment services (Faster Payments, Direct Debit, Cheques, CASS/CISA switching): roadmaps, business cases and governance papers.",
+   "notes": "Gaps: wants experience managing regulated or payments-scheme products with roadmap responsibility. Licence not verified — check the GOV.UK register for Pay.UK Ltd before applying. Read from a stored copy of the advert of unknown date, so confirm it is still open.",
+   "url": "https://job-boards.eu.greenhouse.io/payuk/jobs/5053805101",
+   "source": "Pay.UK careers (Greenhouse)",
+   "added": "2026-12-10",
+   "legal_entity": "Pay.UK Ltd — not matched on the register in a previous check; GOV.UK register not reachable from here.",
+   "last_verified": "2026-12-10",
+   "history": [
+    {
+     "at": "2026-12-10T09:02:17Z",
+     "what": "Daily search: added (official advert opened; licence unverified)"
+    }
+   ]
+  },
+  {
+   "id": "N152",
+   "stage": "Watchlist — verify licence",
+   "alert": "🟢 Open — no deadline",
+   "organisation": "Digital Practice",
+   "role": "Senior Product Manager",
+   "sector": "Non-university",
+   "location": "Winchester (hybrid, 2 days; office opens Jan 2027)",
+   "salary": "£120,000 + share options",
+   "deadline": "",
+   "deadline_text": "No closing date shown (added 9 Dec 2026; still live per Hunt UK Visa Sponsors). Direct applications via employer form.",
+   "sponsorship": "❔ Unknown — Hunt UK Visa Sponsors says a licence is held, but its linked entity (Loudoun Veterinary Clinic Ltd) may not be the employer; advert silent",
+   "fit": 6,
+   "fit_reason": "Senior B2B SaaS product lead role owning a roadmap and line-managing a Product Owner, mirroring his SAMS360 product-lead and team-lead experience.",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "jd_focus": "Own the roadmap for a client-communications SaaS platform for vets and groomers, line-manage the Product Owner, run discovery and ship AI/LLM features.",
+   "notes": "Gaps: wants shipped AI/LLM features and veterinary/SMB SaaS context; salary signals a very senior bar. Legal entity unclear — verify the employing company on the GOV.UK register before applying. Apply via the employer form linked in the advert (https://forms.cloud.microsoft/e/Qck38Fxy6U).",
+   "url": "https://huntukvisasponsors.com/job/senior-product-manager-at-digital-practice-nizl-bibvhxi",
+   "source": "Hunt UK Visa Sponsors (employer apply form linked)",
+   "added": "2026-12-10",
+   "legal_entity": "Unclear — Hunt links it to Loudoun Veterinary Clinic Ltd; not verified. GOV.UK register not reachable from here.",
+   "last_verified": "2026-12-10",
+   "history": [
+    {
+     "at": "2026-12-10T09:02:17Z",
+     "what": "Daily search: added (listing verified live via Hunt UK Visa Sponsors; legal entity unverified)"
     }
    ]
   }
