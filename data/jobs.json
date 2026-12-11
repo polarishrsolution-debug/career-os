@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:39:42Z",
+ "updated": "2026-12-11T09:39:45Z",
  "rows": [
   {
    "id": "T001",
@@ -3422,7 +3422,7 @@
   {
    "id": "N035",
    "stage": "To apply",
-   "alert": "🟡 Closes in 29 days",
+   "alert": "🟡 Closes in 28 days",
    "organisation": "University of Sheffield (IT Services)",
    "role": "Product Manager – Research & Innovation (Research Skills & Research Practice)",
    "sector": "University",
@@ -6717,7 +6717,7 @@
   {
    "id": "N131",
    "stage": "To apply",
-   "alert": "🟠 Closes in 5 days",
+   "alert": "🟠 Closes in 4 days",
    "organisation": "Allianz UK",
    "role": "Product Owner (AEIS digital tools – D365 / Totalmobile)",
    "sector": "Non-university",
@@ -6748,7 +6748,7 @@
   {
    "id": "N132",
    "stage": "To apply",
-   "alert": "🟡 Closes in 17 days",
+   "alert": "🟡 Closes in 16 days",
    "organisation": "CGI",
    "role": "Delivery Manager / Product Owner",
    "sector": "Non-university",
@@ -6841,7 +6841,7 @@
   {
    "id": "N135",
    "stage": "To apply",
-   "alert": "🟠 Closes in 7 days",
+   "alert": "🟠 Closes in 6 days",
    "organisation": "Blue Cross",
    "role": "Business Analyst - CRM",
    "sector": "Non-university",
@@ -6907,7 +6907,7 @@
   {
    "id": "N137",
    "stage": "To apply",
-   "alert": "🟡 Closes in 26 days",
+   "alert": "🟡 Closes in 25 days",
    "organisation": "Experian",
    "role": "Product Manager – B2B – Fintech (Consumer Information & Intelligent Document Processing platform)",
    "sector": "Non-university",
@@ -6938,7 +6938,7 @@
   {
    "id": "N138",
    "stage": "To apply",
-   "alert": "🟡 Closes in 26 days",
+   "alert": "🟡 Closes in 25 days",
    "organisation": "Experian",
    "role": "Product Manager – Open Banking & Transaction Intelligence",
    "sector": "Non-university",
@@ -6969,7 +6969,7 @@
   {
    "id": "N139",
    "stage": "To apply",
-   "alert": "🟡 Closes in 18 days",
+   "alert": "🟡 Closes in 17 days",
    "organisation": "Experian",
    "role": "Senior Product Owner – Open Banking",
    "sector": "Non-university",
@@ -7062,7 +7062,7 @@
   {
    "id": "N142",
    "stage": "To apply",
-   "alert": "🟡 Closes in 15 days",
+   "alert": "🟡 Closes in 14 days",
    "organisation": "Tribal Group",
    "role": "Professional Services Consultant – Dynamics (ref RAF-3040-26)",
    "sector": "Non-university",
@@ -7093,7 +7093,7 @@
   {
    "id": "N143",
    "stage": "To apply",
-   "alert": "🔴 Closes in 1 day",
+   "alert": "🔴 Closes in 0 days",
    "organisation": "Tribal Group",
    "role": "Product Owner – SITS (ref RAF-3053-26)",
    "sector": "Non-university",
@@ -7124,7 +7124,7 @@
   {
    "id": "N144",
    "stage": "To apply",
-   "alert": "🟡 Closes in 26 days",
+   "alert": "🟡 Closes in 25 days",
    "organisation": "Datatonic",
    "role": "AI Solutions Product Owner",
    "sector": "Non-university",
@@ -7248,7 +7248,7 @@
   {
    "id": "N148",
    "stage": "To apply",
-   "alert": "🟠 Closes in 4 days",
+   "alert": "🟠 Closes in 3 days",
    "organisation": "Inforcer",
    "role": "Implementation Manager – UK",
    "sector": "Non-university",
@@ -7397,6 +7397,99 @@
     {
      "at": "2026-12-10T09:02:17Z",
      "what": "Daily search: added (listing verified live via Hunt UK Visa Sponsors; legal entity unverified)"
+    }
+   ]
+  },
+  {
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "deadline": "",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "id": "N153",
+   "organisation": "AND Digital",
+   "role": "Product Manager",
+   "sector": "Non-university",
+   "location": "Bradford (on-site/hybrid not stated)",
+   "salary": "Not stated",
+   "deadline_text": "No closing date stated (listed 9 Dec 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: AND Digital Ltd on the register (licence and recent visa issuance per Hunt UK Visa Sponsors register data), advert silent",
+   "fit": "7.5",
+   "fit_reason": "Roadmap, backlog and data-led prioritisation across Product, Ops, Risk and Compliance mirror his SAMS360 product lead work, and Bradford is commutable from Sheffield.",
+   "jd_focus": "Define product strategy and roadmap, own and prioritise the backlog, write user stories, track KPIs with Product, Operations, Risk, Compliance and Customer teams on a large client programme.",
+   "notes": "Gap: wants experience across large, complex programmes and regulated (risk/compliance) settings — frame SAMS Pay/payments work. Consultancy client may be financial services. A duplicate listing (2 Dec) closed 8 Dec; this one was live 9 Dec. Licence checked via Hunt UK Visa Sponsors, not the GOV.UK CSV directly.",
+   "url": "https://huntukvisasponsors.com/job/product-manager-at-and-digital-wz3zp9yypvuq",
+   "source": "Hunt UK Visa Sponsors",
+   "legal_entity": "AND Digital Ltd (to confirm on GOV.UK register)",
+   "history": [
+    {
+     "at": "2026-12-11T09:02:34Z",
+     "what": "Daily search: added (advert live on Hunt UK Visa Sponsors; employer's own page could not be opened today — check it before applying)"
+    }
+   ]
+  },
+  {
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "deadline": "",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "id": "N154",
+   "organisation": "CGI",
+   "role": "Senior Business Analyst",
+   "sector": "Non-university",
+   "location": "UK-wide, hybrid",
+   "salary": "Competitive (not stated)",
+   "deadline_text": "No closing date stated (listed 10 Dec 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: CGI IT UK Limited on the register (17+ CoS for SOC 2133 in 2025 per Hunt UK Visa Sponsors), advert silent",
+   "fit": "7.5",
+   "fit_reason": "Leading BA work on small-to-medium projects — requirements, process mapping, root-cause analysis, agile/waterfall — matches his core BA background.",
+   "jd_focus": "Lead business analysis on small/medium projects and support larger programmes: requirements management, process mapping and improvement, root-cause analysis, stakeholder agreement.",
+   "notes": "Check whether the client account needs UK security clearance (some CGI BA roles do — SC usually needs UK residence history). Find the posting on CGI careers (cgi.njoyn.com) before applying. Different role from N132 (CGI Delivery Manager / PO).",
+   "url": "https://huntukvisasponsors.com/job/senior-business-analyst-at-cgi-qvsuqbasesu",
+   "source": "Hunt UK Visa Sponsors",
+   "legal_entity": "CGI IT UK Limited (to confirm on GOV.UK register)",
+   "history": [
+    {
+     "at": "2026-12-11T09:02:34Z",
+     "what": "Daily search: added (advert live on Hunt UK Visa Sponsors; employer's own page could not be opened today — check it before applying)"
+    }
+   ]
+  },
+  {
+   "stage": "To apply",
+   "alert": "🟢 Open — no deadline",
+   "deadline": "",
+   "submission": "Not started",
+   "interview_status": "—",
+   "interview_datetime": "",
+   "added": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "id": "N155",
+   "organisation": "Oxford University Press",
+   "role": "Product Manager – Oxford Languages (lexical data licensing)",
+   "sector": "Non-university",
+   "location": "Oxford, hybrid (min 2 days/week in office)",
+   "salary": "Not stated + discretionary annual payment",
+   "deadline_text": "No closing date stated (listed 4 Dec 2026)",
+   "sponsorship": "⚠️ Licensed — unconfirmed: Oxford University Press (University of Oxford) licensed sponsor per Hunt UK Visa Sponsors register data, advert silent",
+   "fit": "6.5",
+   "fit_reason": "Discovery-led product role in educational/academic publishing that uses his product portfolio and data science background, though the commercial data-licensing focus is new to him.",
+   "jd_focus": "Shape the next phase of Oxford Languages' lexical data licensing business: test customer propositions, build commercial evidence and a prioritised roadmap, take validated ideas to market.",
+   "notes": "Gaps: B2B data-licensing commercial experience and go-to-market; language data/AI is a plus (MSc Data Science helps). Oxford relocation. Advert PDF 'OL Product Manager - November 2026'. Apply via jobs.oup.com.",
+   "url": "https://huntukvisasponsors.com/job/product-manager-at-oxford-university-press-wg53qmda947",
+   "source": "Hunt UK Visa Sponsors",
+   "legal_entity": "Oxford University Press (department of the University of Oxford) — confirm register entry",
+   "history": [
+    {
+     "at": "2026-12-11T09:02:34Z",
+     "what": "Daily search: added (advert live on Hunt UK Visa Sponsors; employer's own page could not be opened today — check it before applying)"
     }
    ]
   }
